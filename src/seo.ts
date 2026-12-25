@@ -27,17 +27,17 @@ export const SEO: Record<Route, Record<Lang, Meta>> = {
     en: {
       title: "PrivChat Server — The Rust realtime core",
       description:
-        "One open-source server binary for messaging, channel events, and typed RPC over QUIC, TCP, and WebSocket — memory-safe Rust, server-authoritative sync, built-in abuse protection, fully self-hosted.",
+        "Run PrivChat as one Rust process or deploy global Gateway Server nodes with a regional Raft Message Server cluster. Clients keep the same QUIC, TCP and WebSocket protocol.",
     },
     cn: {
       title: "PrivChat Server — Rust 实时核心",
       description:
-        "一个开源服务端二进制承载消息、Channel 事件与强类型 RPC，运行在 QUIC、TCP 与 WebSocket 上 — 内存安全的 Rust、服务端权威同步、内建滥用防护、完全自托管。",
+        "从单进程起步，按需部署全球多节点 Gateway Server 和区域内 Raft Message Server 集群。客户端沿用 QUIC、TCP 和 WebSocket 协议。",
     },
     tw: {
       title: "PrivChat Server — Rust 即時核心",
       description:
-        "一個開源伺服器二進位承載訊息、Channel 事件與強型別 RPC，執行在 QUIC、TCP 與 WebSocket 上 — 記憶體安全的 Rust、伺服器端權威同步、內建濫用防護、完全自架。",
+        "從單一程序起步，依需求部署全球多節點 Gateway Server 和區域內 Raft Message Server 叢集。用戶端沿用 QUIC、TCP 和 WebSocket 協定。",
     },
   },
   "/app/": {
@@ -146,17 +146,17 @@ export const SEO: Record<Route, Record<Lang, Meta>> = {
     en: {
       title: "Protocol & Architecture — PrivChat",
       description:
-        "One wire protocol over QUIC, TCP, and WebSocket: channels, typed transfer RPC, server-authoritative sync, and a defined connection lifecycle.",
+        "Gateways handle connections worldwide. One Msg region orders messages, checks permissions and coordinates delivery. Regional Raft is available for testing.",
     },
     cn: {
       title: "协议与架构 — PrivChat",
       description:
-        "一套线上协议运行在 QUIC、TCP 与 WebSocket 上：Channel、强类型 transfer RPC、服务端权威同步与明确定义的连接生命周期。",
+        "全球多节点网关负责接入，单个 Msg 区域负责消息排序、权限校验与投递调度。可在隔离环境验证区域内 Raft 集群。",
     },
     tw: {
       title: "協定與架構 — PrivChat",
       description:
-        "一套線上協定執行在 QUIC、TCP 與 WebSocket 上：Channel、強型別 transfer RPC、伺服器端權威同步與明確定義的連線生命週期。",
+        "全球多節點閘道負責連線，單一 Msg 區域負責訊息排序、權限檢查與傳送排程。可在隔離環境驗證區域內 Raft 叢集。",
     },
   },
   "/tutorials/": {

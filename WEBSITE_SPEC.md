@@ -1,5 +1,13 @@
 # PrivChat 官网 — 决策日志（历史过程记录）
 
+## 当前站点与部署内容（2026-12-25）
+
+现有 13 条路由，英、简中、繁中共 39 页。以 `scripts/prerender.mjs` 和 `src/seo.ts` 为准。下方早期版本的数量和定价页属于历史记录。
+
+- 首页提供架构入口，`/server/` 对照默认单体、多地 Gate 和单区域 Raft 实验模式。
+- `/architecture/` 说明请求、提交和恢复，`/tutorials/` 引用容量、原生 WAL 复验和通话配置，三语正文由 `src/Deployment.tsx` 维护。
+- 全球接入与跨区域消息复制分开描述。发布前对照服务端 `docs/GATE_MSG.md` 和 `docs/REGIONAL_RAFT.md`。本机回环验收不外推为公网容量。
+
 > **⚠️ 本文件不是官网的权威规范。** 常青 SSOT 在
 > **`privchat-docs/spec/01-global/WEBSITE_SPEC.md`**
 > （定位、每页内容与作用、语言体系、SEO 体系、技术架构、维护守则）。

@@ -147,7 +147,7 @@ const T = {
         },
         {
           title: "Files & media",
-          tags: ["Image / audio / video / files", "Upload & download", "Media preview", "SDK thumbnails"],
+          tags: ["Image / audio / video / files", "Upload & download", "Media preview", "SDK thumbnails", "Resumable uploads", "Encrypted attachments at rest", "WebRTC and LiveKit call signaling"],
         },
         {
           title: "Notifications & push",
@@ -296,7 +296,7 @@ const T = {
         },
         {
           title: "文件与媒体",
-          tags: ["图片 / 音频 / 视频 / 文件", "上传与下载", "媒体预览", "SDK 缩略图"],
+          tags: ["图片 / 音频 / 视频 / 文件", "上传与下载", "媒体预览", "SDK 缩略图", "断点续传", "附件加密存储", "WebRTC 与 LiveKit 通话信令"],
         },
         {
           title: "通知与推送",
@@ -445,7 +445,7 @@ const T = {
         },
         {
           title: "檔案與媒體",
-          tags: ["圖片 / 音訊 / 影片 / 檔案", "上傳與下載", "媒體預覽", "SDK 縮圖"],
+          tags: ["圖片 / 音訊 / 影片 / 檔案", "上傳與下載", "媒體預覽", "SDK 縮圖", "斷點續傳", "附件加密儲存", "WebRTC 與 LiveKit 通話訊號"],
         },
         {
           title: "通知與推送",

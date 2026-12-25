@@ -5,7 +5,7 @@ import { useT } from "../i18n";
 const COMMUNITY_ICONS = [MessageSquare, Code2, ShieldCheck];
 
 const openSourceRepos: [string, string, string, string][] = [
-  ["privchat", "Rust realtime server core", "Rust", "https://github.com/privchat/privchat"],
+  ["privchat", "Rust server, distributed Gateways and regional Raft", "Rust", "https://github.com/privchat/privchat"],
   ["privchat-sdk", "Core client engine and FFI", "Rust", "https://github.com/privchat/privchat-sdk"],
   ["privchat-sdk-typescript", "Browser and desktop SDK", "TypeScript", "https://github.com/privchat/privchat-sdk-typescript"],
   ["privchat-sdk-kotlin", "Kotlin Multiplatform bindings", "Kotlin", "https://github.com/privchat/privchat-sdk-kotlin"],

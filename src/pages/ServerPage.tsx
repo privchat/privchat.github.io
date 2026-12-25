@@ -1,3 +1,4 @@
+import { Deployment } from "../Deployment";
 import {
   ArrowRight,
   BellRing,
@@ -44,7 +45,7 @@ const T = {
       eyebrow: "PrivChat Server",
       title: "The realtime core,",
       accent: "built in Rust.",
-      body: "One server binary carries messaging, channel events, and typed RPC over QUIC, TCP, and WebSocket — open source, self-hosted, and already running production messaging, payments, and games.",
+      body: "Run PrivChat as one Rust process or deploy global Gateway Server nodes with a regional Raft Message Server cluster. Clients keep the same QUIC, TCP and WebSocket protocol.",
       primary: "View the source",
       secondary: "See the architecture",
     },
@@ -55,7 +56,7 @@ const T = {
       cards: [
         {
           title: "Rust, end to end",
-          body: "Memory safety without a garbage collector: no GC pauses in the hot path, predictable latency, and a single static binary to deploy.",
+          body: "Memory safety without a garbage collector: no GC pauses in the hot path, predictable latency, and a single-process option for small deployments.",
         },
         {
           title: "Three transports, one protocol",
@@ -99,7 +100,7 @@ const T = {
         },
         {
           title: "Deployment shape",
-          tags: ["One static binary", "Docker / Compose", "PostgreSQL + Redis", "Config: TOML + env vars"],
+          tags: ["Standalone / Gate + Msg", "Docker / Compose", "PostgreSQL + Redis", "Config: TOML + env vars"],
         },
       ],
     },
@@ -151,7 +152,7 @@ const T = {
       eyebrow: "PrivChat Server",
       title: "实时核心，",
       accent: "以 Rust 打造。",
-      body: "一个服务端二进制承载消息、Channel 事件与强类型 RPC，运行在 QUIC、TCP 与 WebSocket 之上 — 开源、自托管，已在生产环境支撑消息、支付与游戏。",
+      body: "从单进程起步，按需部署全球多节点 Gateway Server 和区域内 Raft Message Server 集群。客户端沿用 QUIC、TCP 和 WebSocket 协议。",
       primary: "查看源码",
       secondary: "查看架构",
     },
@@ -162,7 +163,7 @@ const T = {
       cards: [
         {
           title: "Rust 贯穿始终",
-          body: "无垃圾回收的内存安全：热路径没有 GC 停顿，延迟可预期，部署只需一个静态二进制。",
+          body: "无垃圾回收的内存安全：热路径没有 GC 停顿，延迟可预期，小型部署可只运行一个进程。",
         },
         {
           title: "三种传输，一套协议",
@@ -206,7 +207,7 @@ const T = {
         },
         {
           title: "部署形态",
-          tags: ["单个静态二进制", "Docker / Compose", "PostgreSQL + Redis", "配置：TOML + 环境变量"],
+          tags: ["单体或 Gate + Msg", "Docker / Compose", "PostgreSQL + Redis", "配置：TOML + 环境变量"],
         },
       ],
     },
@@ -258,7 +259,7 @@ const T = {
       eyebrow: "PrivChat Server",
       title: "即時核心，",
       accent: "以 Rust 打造。",
-      body: "一個伺服器二進位承載訊息、Channel 事件與強型別 RPC，執行在 QUIC、TCP 與 WebSocket 之上 — 開源、自架，已在生產環境支撐訊息、支付與遊戲。",
+      body: "從單一程序起步，依需求部署全球多節點 Gateway Server 和區域內 Raft Message Server 叢集。用戶端沿用 QUIC、TCP 和 WebSocket 協定。",
       primary: "檢視原始碼",
       secondary: "查看架構",
     },
@@ -269,7 +270,7 @@ const T = {
       cards: [
         {
           title: "Rust 貫穿始終",
-          body: "無垃圾回收的記憶體安全：熱路徑沒有 GC 停頓，延遲可預期，部署只需一個靜態二進位。",
+          body: "無垃圾回收的記憶體安全：熱路徑沒有 GC 停頓，延遲可預期，小型部署可只執行一個程序。",
         },
         {
           title: "三種傳輸，一套協定",
@@ -313,7 +314,7 @@ const T = {
         },
         {
           title: "部署形態",
-          tags: ["單個靜態二進位", "Docker / Compose", "PostgreSQL + Redis", "設定：TOML + 環境變數"],
+          tags: ["單體或 Gate + Msg", "Docker / Compose", "PostgreSQL + Redis", "設定：TOML + 環境變數"],
         },
       ],
     },
@@ -376,6 +377,8 @@ export function ServerPage() {
         primary={{ label: t.hero.primary, href: "/open-source/", icon: Code2 }}
         secondary={{ label: t.hero.secondary, href: "/architecture/", icon: Layers3 }}
       />
+
+      <Deployment topic="server" />
 
       <section className="section">
         <div className="container split-heading">

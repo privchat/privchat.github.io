@@ -65,7 +65,7 @@ const T = {
     arch: {
       eyebrow: "Protocol & architecture",
       title: "One backbone for chat, events, RPC, and modules.",
-      body: "Clients speak one protocol over QUIC, TCP, or WebSocket. The server core fans out channels, answers typed RPC, and keeps sync authoritative.",
+      body: "Gateways handle connections worldwide. One Msg region orders messages, checks permissions and coordinates delivery. Regional Raft is available for testing.",
       cta: "Dive into the architecture",
     },
     showcase: {
@@ -144,7 +144,7 @@ const T = {
     arch: {
       eyebrow: "协议与架构",
       title: "聊天、事件、RPC 与模块，共用一个底座。",
-      body: "客户端通过 QUIC、TCP 或 WebSocket 说同一套协议。服务端核心负责 Channel 广播、应答强类型 RPC，并保证同步的权威性。",
+      body: "全球多节点网关负责接入，单个 Msg 区域负责消息排序、权限校验与投递调度。可在隔离环境验证区域内 Raft 集群。",
       cta: "深入了解架构",
     },
     showcase: {
@@ -223,7 +223,7 @@ const T = {
     arch: {
       eyebrow: "協議與架構",
       title: "聊天、事件、RPC 與模組，共用一個底座。",
-      body: "客戶端透過 QUIC、TCP 或 WebSocket 說同一套協議。服務端核心負責 Channel 廣播、應答強型別 RPC，並保證同步的權威性。",
+      body: "全球多節點閘道負責連線，單一 Msg 區域負責訊息排序、權限檢查與傳送排程。可在隔離環境驗證區域內 Raft 叢集。",
       cta: "深入瞭解架構",
     },
     showcase: {

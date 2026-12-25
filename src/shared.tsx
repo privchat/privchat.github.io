@@ -733,7 +733,7 @@ const archCopy = {
     sdkTitle: "SDK Runtime",
     sdkDetail: "Rust core · TypeScript · Kotlin — connection state, auth, sync, local store",
     serverTitle: "PrivChat Server",
-    serverDetail: "Gateway · channels · subscribe & push · transfer RPC · message sync",
+    serverDetail: "Global Gateways · Message Server · optional regional Raft",
     aria: "PrivChat architecture: clients connect through the SDK runtime over QUIC, TCP, or WebSocket to the server core, which powers application modules",
   },
   cn: {
@@ -742,7 +742,7 @@ const archCopy = {
     sdkTitle: "SDK 运行时",
     sdkDetail: "Rust 内核 · TypeScript · Kotlin — 连接状态、鉴权、同步、本地存储",
     serverTitle: "PrivChat Server",
-    serverDetail: "网关 · Channel · 订阅与推送 · Transfer RPC · 消息同步",
+    serverDetail: "全球网关 · 消息服务 · 可选区域内 Raft",
     aria: "PrivChat 架构：客户端通过 SDK 运行时经 QUIC、TCP 或 WebSocket 连接服务端核心，服务端驱动各业务模块",
   },
   tw: {
@@ -751,7 +751,7 @@ const archCopy = {
     sdkTitle: "SDK 執行環境",
     sdkDetail: "Rust 核心 · TypeScript · Kotlin — 連線狀態、驗證、同步、本地儲存",
     serverTitle: "PrivChat Server",
-    serverDetail: "閘道 · Channel · 訂閱與推送 · Transfer RPC · 訊息同步",
+    serverDetail: "全球閘道 · 訊息服務 · 選用區域內 Raft",
     aria: "PrivChat 架構：客戶端透過 SDK 執行環境經 QUIC、TCP 或 WebSocket 連接伺服器核心，伺服器驅動各業務模組",
   },
 };

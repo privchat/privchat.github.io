@@ -1,3 +1,4 @@
+import { Deployment } from "../Deployment";
 import { Bot, Code2, FileText, Layers3, Rocket, Server } from "lucide-react";
 import {
   ArchitectureDiagram,
@@ -50,7 +51,7 @@ const T = {
         },
         {
           title: "Resume",
-          body: "After any interruption the client re-authenticates, re-subscribes, and recovers from server sequence — no lost messages.",
+          body: "After reconnecting, the client authenticates again, restores subscriptions and requests missing history from its last sequence point.",
         },
       ],
     },
@@ -132,7 +133,7 @@ const T = {
         },
         {
           title: "恢复",
-          body: "任何中断后客户端重新鉴权、重新订阅，并从服务端序列恢复 — 消息不丢。",
+          body: "重连后，客户端重新鉴权、恢复订阅，并按上次记录的序列点补拉历史。",
         },
       ],
     },
@@ -214,7 +215,7 @@ const T = {
         },
         {
           title: "恢復",
-          body: "任何中斷後客戶端重新鑑權、重新訂閱，並從服務端序列恢復 — 訊息不丟。",
+          body: "重新連線後，用戶端重新驗證身分、恢復訂閱，並依照上次記錄的序列點補回歷史訊息。",
         },
       ],
     },
@@ -294,6 +295,8 @@ export function ArchitecturePage() {
           </div>
         </div>
       </section>
+
+      <Deployment topic="architecture" />
 
       <section className="section section-deep">
         <div className="container split-heading">

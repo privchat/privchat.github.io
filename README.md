@@ -1,12 +1,14 @@
 # PrivChat Website
 
 Official V1 website for PrivChat. The site is statically prerendered for SEO:
-10 routes x 3 languages = 30 complete HTML pages.
+13 routes x 3 languages = 39 complete HTML pages.
 
 ## Local Development
 
+Use Node.js 24 or later. GitHub Pages builds the static site on pushes to main.
+
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -21,6 +23,8 @@ renderer, and prerenders every route into full static HTML with page-specific
 `title`, `description`, canonical links, and hreflang alternates.
 
 - `/`
+- `/server/`
+- `/app/`
 - `/chat/`
 - `/game/`
 - `/agents/`
@@ -30,6 +34,7 @@ renderer, and prerenders every route into full static HTML with page-specific
 - `/tutorials/`
 - `/open-source/`
 - `/enterprise/`
+- `/contact/`
 
 Each route is emitted in English, Simplified Chinese (`/zh-hans/...`), and
 Traditional Chinese (`/zh-hant/...`). The build also emits `404.html`,
@@ -53,6 +58,8 @@ This captures desktop and mobile screenshots for every public page into
 - Optimize the first developer path: install, connect, authenticate, subscribe, receive.
 
 ## Project Files
+
+- `src/Deployment.tsx`: three-language deployment choices, message flow and operator guides. Check links against the server runbooks when changing supported topologies.
 
 - `src/pages/`: route-level page content
 - `src/seo.ts`: page metadata for every language and route

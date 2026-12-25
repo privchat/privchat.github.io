@@ -1,3 +1,4 @@
+import { Deployment } from "../Deployment";
 import { ArrowRight, MessageSquare, Terminal } from "lucide-react";
 import { FeatureCard, PageHero, Quickstart, SectionEyebrow, useProtocolFeatures } from "../shared";
 import { useT } from "../i18n";
@@ -26,7 +27,7 @@ const T = {
         {
           step: "02",
           title: "Choose the right SDK",
-          body: "Use TypeScript for web and desktop, Kotlin for mobile surfaces, and Rust for core or native integration.",
+          body: "Use TypeScript for Web and H5, Kotlin for mobile apps and Rust for the native desktop client.",
           href: "https://github.com/privchat",
         },
         {
@@ -67,7 +68,7 @@ const T = {
         {
           step: "02",
           title: "选择合适的 SDK",
-          body: "Web 与桌面用 TypeScript，移动端用 Kotlin，内核或原生集成用 Rust。",
+          body: "Web 和 H5 使用 TypeScript，移动 App 使用 Kotlin，原生桌面端使用 Rust。",
           href: "https://github.com/privchat",
         },
         {
@@ -108,7 +109,7 @@ const T = {
         {
           step: "02",
           title: "選擇合適的 SDK",
-          body: "Web 與桌面用 TypeScript，移動端用 Kotlin，核心或原生整合用 Rust。",
+          body: "Web 和 H5 使用 TypeScript，行動 App 使用 Kotlin，原生桌面端使用 Rust。",
           href: "https://github.com/privchat",
         },
         {
@@ -167,6 +168,8 @@ export function TutorialsPage() {
       </section>
 
       <Quickstart />
+
+      <Deployment topic="tutorials" />
 
       <section className="section section-deep">
         <div className="container split-heading">
